@@ -1,4 +1,4 @@
-# Git Practice — laptop version
+# Git Practice — DAUST
 Practising Git for the DAUST Web Development course.
 I use GitHub to share my work.
 
